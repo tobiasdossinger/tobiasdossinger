@@ -20,7 +20,7 @@ Outside of work, I like contributing to open source and working on my own projec
 #### 🌱 My projects from the past
 
 <!-- projects:start -->
-- [Percy](https://github.com/tobiasdossinger/Percy) - An assistive navigation prototype using computer vision and haptic feedback. (updated 2 years ago)
+- [Percy](https://github.com/tobiasdossinger/Percy) - An assistive navigation prototype using computer vision and haptic feedback. (updated 3 years ago)
 - [Mentacy](https://github.com/tobiasdossinger/Mentacy) - An IoT project combining connected objects, RFID, and physical interaction. (updated 7 years ago)
 - [GymMe](https://github.com/tobiasdossinger/AlexaSkill-GymMe) - An Alexa skill for voice-based fitness experiences. (updated 6 years ago)
 <!-- projects:end -->
